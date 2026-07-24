@@ -1,0 +1,375 @@
+<mxfile host="app.diagrams.net" agent="Codex">
+  <diagram id="farmguard-system-architecture" name="System Architecture">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="iDB1NGrXR0xIkav-shls-478" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;verticalAlign=top;spacingTop=12;" value="사용자 / 브라우저" vertex="1">
+          <mxGeometry height="1400" width="260" x="2863.0892857142862" y="3391.4285714285716" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-479" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;verticalAlign=top;spacingTop=12;" value="프론트엔드 워크플로우" vertex="1">
+          <mxGeometry height="1400" width="950" x="3163.0892857142862" y="3394.4285714285716" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-480" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;verticalAlign=top;spacingTop=12;" value="백엔드 / 상태 처리" vertex="1">
+          <mxGeometry height="1400" width="660" x="4153.089285714286" y="3391.4285714285716" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-481" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;verticalAlign=top;spacingTop=12;" value="장치 / ROS 입력" vertex="1">
+          <mxGeometry height="1400" width="420" x="4863.089285714286" y="3391.4285714285716" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-482" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;fontSize=16;verticalAlign=top;spacingTop=12;" value="SQLite 저장소" vertex="1">
+          <mxGeometry height="1400" width="486.91" x="5303.09" y="3391.43" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-485" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=12;" value="서비스 접속&lt;br&gt;브라우저에서 UI 열기" vertex="1">
+          <mxGeometry height="70" width="190" x="2898.0892857142862" y="3459.9985714285717" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-486" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=12;" value="로그인 페이지&lt;br&gt;아이디 / 비밀번호 입력" vertex="1">
+          <mxGeometry height="74" width="250" x="3253.0892857142862" y="3469.9985714285717" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-487" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=12;" value="로그인 검증&lt;br&gt;POST /api/login" vertex="1">
+          <mxGeometry height="70" width="240" x="4363.089285714286" y="3469.9985714285717" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-488" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=13;" value="로그인 성공?" vertex="1">
+          <mxGeometry height="100" width="130" x="3583.0892857142862" y="3556.4285714285716" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-489" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=12;" value="실패 메시지 표시&lt;br&gt;다시 입력 대기" vertex="1">
+          <mxGeometry height="70" width="230" x="3253.0892857142862" y="3659.9985714285717" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-490" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fontStyle=1;arcSize=12;" value="지자체 관리 화면&lt;br&gt;로그인 성공 후 기본 진입&lt;div&gt;웹캠 감지 / AMR 상태 확인&lt;br&gt;사이드바로 다른 페이지 이동&lt;/div&gt;" vertex="1">
+          <mxGeometry height="96" width="340" x="3253.0892857142862" y="3799.9985714285717" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-491" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fontStyle=1;arcSize=12;" value="공통 사이드바&lt;br&gt;로그인 후 항상 표시&lt;br&gt;지자체 관리 / 카메라 관제&lt;br&gt;통합 보고서 / 저장된 보고서&lt;br&gt;보고서 분석 버튼" vertex="1">
+          <mxGeometry height="340" width="220" x="3203.0892857142862" y="3976.4285714285716" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-492" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fontStyle=1;arcSize=12;" value="실시간 카메라 관제&lt;br&gt;웹캠 / AMR&lt;br&gt;MJPEG 스트림 표시" vertex="1">
+          <mxGeometry height="92" width="340" x="3523.0892857142862" y="4011.4285714285716" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-493" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fontStyle=1;arcSize=12;" value="통합 보고서 화면&lt;br&gt;6단계 이벤트 추적&lt;br&gt;이벤트 발생시간 / 소요 시간" vertex="1">
+          <mxGeometry height="108" width="340" x="3523.0892857142862" y="4171.428571428572" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-495" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fontStyle=1;arcSize=12;" value="저장된 보고서 화면&lt;br&gt;목록 / 상세 조회&lt;br&gt;이름 수정 / 복원" vertex="1">
+          <mxGeometry height="112" width="340" x="3523.0892857142862" y="4391.428571428572" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-496" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=12;" value="보고서 분석 화면&lt;br&gt;저장 보고서 집계&lt;div&gt;연 / 월 / 일 처리 현황&lt;br&gt;&lt;div&gt;점검 필요 보고서 목록&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="104" width="340" x="3524.0892857142862" y="4571.428571428572" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-498" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=12;" value="상태 조회 API&lt;br&gt;GET /api/status&lt;br&gt;GET /api/report" vertex="1">
+          <mxGeometry height="90" width="270" x="4348.089285714286" y="3669.9985714285717" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-499" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=12;" value="상태 스냅샷&lt;br&gt;webcam.status&lt;br&gt;amr.status&lt;br&gt;report timestamps" vertex="1">
+          <mxGeometry height="110" width="320" x="4323.089285714286" y="3909.9985714285717" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-501" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=12;" value="보고서 API&lt;br&gt;GET /api/reports&lt;br&gt;GET /api/reports/{id}&lt;br&gt;PATCH /api/reports/{id}/title&lt;br&gt;POST /api/reports/{id}/restore" vertex="1">
+          <mxGeometry height="132" width="330" x="4914.999285714286" y="4459.998571428571" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-502" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=12;" value="USB 웹캠&lt;br&gt;/dev/video* 선택&lt;br&gt;OpenCV 캡처" vertex="1">
+          <mxGeometry height="92" width="240" x="4953.089285714286" y="3979.9985714285717" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-503" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;arcSize=12;" value="상태 이벤트 토픽&lt;br&gt;/status_event&lt;br&gt;std_msgs/msg/String&lt;br&gt;robot_id / event / state&lt;br&gt;timestamp" vertex="1">
+          <mxGeometry height="122" width="300" x="4923.089285714286" y="3773.9985714285717" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-504" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;arcSize=12;" value="AMR 카메라 토픽&lt;br&gt;/robot8/oakd/rgb/image_raw/compressed&lt;br&gt;/robot11/oakd/rgb/image_raw/compressed&lt;br&gt;sensor_msgs/msg/CompressedImage" vertex="1">
+          <mxGeometry height="128" width="340" x="4909.999285714286" y="4179.998571428572" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-505" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=12;" value="최신 프레임 버퍼&lt;br&gt;웹캠 JPEG&lt;br&gt;AMR CompressedImage&lt;br&gt;브라우저용 MJPEG 중계" vertex="1">
+          <mxGeometry height="112" width="320" x="4323.089285714286" y="4379.998571428571" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-506" parent="1" style="shape=cylinder3d;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fontSize=12;" value="SQLite&lt;br&gt;backend/reports.sqlite3&lt;br&gt;table: saved_reports&lt;br&gt;title, scenario_status&lt;br&gt;event *_at fields&lt;br&gt;report_json&lt;br&gt;created_at / updated_at" vertex="1">
+          <mxGeometry height="190" width="220" x="5429.999285714286" y="4430.998571428571" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-507" parent="1" style="rhombus;whiteSpace=wrap;html=1;fontSize=12;" value="RETURN_DONE&lt;br&gt;report.amr_return_done_at" vertex="1">
+          <mxGeometry height="110" width="170" x="4193.089285714286" y="4600.998571428571" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-508" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fontStyle=1;arcSize=12;" value="보고서 자동 저장&lt;br&gt;복귀 완료 시 1회 저장&lt;br&gt;중복 저장 방지" vertex="1">
+          <mxGeometry height="92" width="220" x="4549.999285714286" y="4609.998571428571" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-509" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-485" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-486" value="접속">
+          <mxGeometry relative="1" x="-0.3708" y="20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="3130" y="3490" />
+              <mxPoint x="3130" y="3490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-510" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-486" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-487" value="로그인 버튼 클릭">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-511" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-487" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-488" value="인증 결과 수신">
+          <mxGeometry relative="1" x="0.3128" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="4483" y="3606" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-512" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-488" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-490" value="성공 시 기본 진입">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3648" y="3728" />
+              <mxPoint x="3530" y="3728" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-513" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-488" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-489" value="로그인 실패">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-514" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-489" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;dashed=1;" target="iDB1NGrXR0xIkav-shls-486" value="다시 입력">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3213" y="3700" />
+              <mxPoint x="3213" y="3520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-515" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-491" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-490" value="기본 진입 페이지&lt;div&gt;지자체 관리 버튼 클릭&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3260" y="3936" />
+              <mxPoint x="3490" y="3936" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-516" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-491" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-492" value="카메라 관제 버튼 클릭">
+          <mxGeometry relative="1" x="-0.1907" y="-57" as="geometry">
+            <mxPoint y="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-517" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-491" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-493" value="통합 보고서 버튼 클릭">
+          <mxGeometry relative="1" x="0.4419" y="-15" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-518" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-491" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-495" value="저장된 보고서 버튼 클릭">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3370" y="4447" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-519" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-491" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-496" value="보고서 분석 버튼 클릭">
+          <mxGeometry relative="1" x="0.1848" y="-17" as="geometry">
+            <mxPoint x="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="3313" y="4623" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-520" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-490" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-498" value="화면이 열려 있는 동안 1초마다 상태 조회">
+          <mxGeometry relative="1" x="0.172" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="3880" y="3830" />
+              <mxPoint x="3880" y="3720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-521" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-498" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-499" value="백엔드 메모리 상태 스냅샷 반환">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-522" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-499" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;dashed=1;" target="iDB1NGrXR0xIkav-shls-490" value="웹캠 / AMR / 보고서 카드 갱신">
+          <mxGeometry relative="1" x="-0.1673" y="-20" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="3913" y="3940" />
+              <mxPoint x="3913" y="3870" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-523" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-503" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-499" value="이벤트를 현재 상태와 보고서 시간으로 변환">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5073" y="3940" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-524" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-492" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-500" value="화면이 열리면 1초마다 스트림을 요청">
+          <mxGeometry relative="1" x="-0.0808" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="4230" y="4040" />
+              <mxPoint x="4230" y="4216" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-525" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-500" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-505" value="OpenCV가 읽은 프레임을 JPEG 버퍼로 저장">
+          <mxGeometry relative="1" x="0.4445" as="geometry">
+            <mxPoint y="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="4550" y="4330" />
+              <mxPoint x="4550" y="4330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-526" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-504" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-505" value="브라우저가 직접 읽지 못하는 압축 이미지를 백엔드가 중계">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5080" y="4436" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-527" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-505" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;dashed=1;" target="iDB1NGrXR0xIkav-shls-500" value="최신 프레임을 MJPEG 응답으로 공급">
+          <mxGeometry relative="1" x="0.2963" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="4440" y="4330" />
+              <mxPoint x="4440" y="4330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-528" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-500" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;dashed=1;" target="iDB1NGrXR0xIkav-shls-492" value="실시간 화면 표시">
+          <mxGeometry relative="1" x="0.0875" as="geometry">
+            <mxPoint x="1" as="offset" />
+            <Array as="points">
+              <mxPoint x="4380" y="4070" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-530" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-499" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;dashed=1;" target="iDB1NGrXR0xIkav-shls-493" value="이벤트 시간과 현재 상태를 보고서에 표시&lt;div&gt;&lt;span style=&quot;font-size: 12px; white-space: normal; background-color: rgb(236, 236, 236);&quot;&gt;웹 카메라 물체 탐지&lt;/span&gt;&lt;br style=&quot;font-size: 12px; white-space: normal; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;font-size: 12px; white-space: normal; background-color: rgb(236, 236, 236);&quot;&gt;AMR undock&lt;/span&gt;&lt;br style=&quot;font-size: 12px; white-space: normal; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;font-size: 12px; white-space: normal; background-color: rgb(236, 236, 236);&quot;&gt;순찰 시작&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px; white-space: normal; background-color: rgb(236, 236, 236);&quot;&gt;물체 탐지&lt;/span&gt;&lt;br style=&quot;font-size: 12px; white-space: normal; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;font-size: 12px; white-space: normal; background-color: rgb(236, 236, 236);&quot;&gt;퇴치 완료&lt;/span&gt;&lt;br style=&quot;font-size: 12px; white-space: normal; background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;font-size: 12px; white-space: normal; background-color: rgb(236, 236, 236);&quot;&gt;복귀 완료&lt;/span&gt;&lt;/div&gt;">
+          <mxGeometry relative="1" x="0.5364" y="-35" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="4070" y="3965" />
+              <mxPoint x="4070" y="4225" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-531" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-499" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-507" value="RETURN_DONE가 들어오면 복귀 완료로 기록">
+          <mxGeometry relative="1" x="0.1927" y="-8" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="4258" y="3990" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-532" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-507" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-508" value="보고서 종료 시 자동 저장">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4400" y="4656" />
+              <mxPoint x="4400" y="4656" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-533" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-508" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-506" value="완료 보고서를 saved_reports에 INSERT">
+          <mxGeometry relative="1" x="0.6149" y="-14" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="5540" y="4656" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-534" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-495" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-501" value="선택한 보고서를 조회 / 이름 수정 / 복원">
+          <mxGeometry relative="1" x="0.2393" y="10" as="geometry">
+            <mxPoint x="-1" as="offset" />
+            <Array as="points">
+              <mxPoint x="4050" y="4432" />
+              <mxPoint x="4050" y="4550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-535" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-495" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;dashed=1;" target="iDB1NGrXR0xIkav-shls-493" value="불러오기 버튼 클릭 후 통합 보고서로 이동">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3713.0892857142862" y="4432.428571428572" />
+              <mxPoint x="3713.0892857142862" y="4225.428571428572" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-536" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-501" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-506" value="SELECT / UPDATE">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-537" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-506" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;dashed=1;" target="iDB1NGrXR0xIkav-shls-501" value="저장된 보고서 행 반환">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5310" y="4550" />
+              <mxPoint x="5310" y="4550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-538" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-501" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-499" value="복원하면 현재 상태를 보고서 시점으로 되돌림">
+          <mxGeometry relative="1" x="0.7521" y="-22" as="geometry">
+            <mxPoint x="19" y="12" as="offset" />
+            <Array as="points">
+              <mxPoint x="4740" y="4500" />
+              <mxPoint x="4740" y="3990" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-539" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-496" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;" target="iDB1NGrXR0xIkav-shls-501" value="저장 보고서를 읽어 집계">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3694" y="4760" />
+              <mxPoint x="5080" y="4760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-541" edge="1" parent="1" source="iDB1NGrXR0xIkav-shls-502" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeWidth=2;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="iDB1NGrXR0xIkav-shls-505" value="Opencv에서 이미지 캡처 후 JPEG로 변환&lt;div&gt;15fps 주기 (0.066초 간격으로 프레임 읽기)&lt;/div&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4800" y="4026" />
+              <mxPoint x="4800" y="4408" />
+            </Array>
+            <mxPoint x="5073" y="3572" as="sourcePoint" />
+            <mxPoint x="4323" y="4546" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="iDB1NGrXR0xIkav-shls-500" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;arcSize=12;" value="카메라 스트림 API&lt;br&gt;/api/cameras/webcam/stream&lt;br&gt;/api/cameras/amr1/stream&lt;br&gt;/api/cameras/amr2/stream" vertex="1">
+          <mxGeometry height="112" width="300" x="4333.089285714286" y="4159.998571428571" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-1" parent="1" style="whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="290" width="569.67" x="3190.33" y="3460" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Login Page&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="3190" y="3436" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-3" parent="1" style="whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="130" width="449.67" x="3190.33" y="3780" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b&gt;관리화면 Page&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="3190" y="3754" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-5" parent="1" style="whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="110" width="449.67" x="3460.33" y="4000" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Camera Page&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="90" x="3460" y="3970" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-7" parent="1" style="whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="128" width="449.67" x="3460.66" y="4162" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b&gt;통합 보고서 Page&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="3480" y="4132" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-9" parent="1" style="whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="128" width="449.67" x="3460" y="4387" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b&gt;보고서 조회 Page&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="3479.34" y="4357" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-11" parent="1" style="whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;strokeWidth=2;" value="" vertex="1">
+          <mxGeometry height="128" width="449.67" x="3460.66" y="4560" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b&gt;보고서 분석 Page&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="3480" y="4530" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-16" parent="1" style="text;whiteSpace=wrap;html=1;align=center;" value="&lt;span style=&quot;font-size: 11px; text-wrap-mode: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Webcam image 백엔드의 최신 버퍼에 저장&lt;/span&gt;" vertex="1">
+          <mxGeometry height="40" width="210" x="4800" y="4092" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-18" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=4;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="38.57" width="253.82" x="2867.18" y="3391.43" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-19" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=4;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="48.57" width="946.91" x="3165.09" y="3391.43" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-20" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=4;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="48.57" width="656.91" x="4155.09" y="3391.43" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-21" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=4;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="48.57" width="416.91" x="4865.09" y="3394.43" as="geometry" />
+        </mxCell>
+        <mxCell id="ICuP3AGvXqUsHeEKEgbh-22" parent="1" style="whiteSpace=wrap;html=1;strokeWidth=4;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="48.57" width="486.91" x="5303.09" y="3394.43" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

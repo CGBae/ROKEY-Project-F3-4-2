@@ -12,6 +12,9 @@ log/
 # Local Codex/WayLog session history
 /.waylog/
 
+# Local editor metadata and generated IntelliSense databases
+.vscode/
+
 # FarmGuard UI: installed dependencies and generated frontend output
 /farmguard_bot/src/ui/frontend/node_modules/
 /farmguard_bot/src/ui/frontend/dist/
@@ -31,6 +34,5 @@ log/
 # Accidental npm lockfiles in folders without a package.json
 /farmguard_bot/src/ui/package-lock.json
 /farmguard_bot/src/ui/backend/package-lock.json
-
 
 
